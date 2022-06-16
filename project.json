@@ -1,0 +1,15 @@
+{
+  "input": "src",
+  "main": "main",
+  "schema": {
+    "url": "https://cleword.cn/modelling/surfer/schema"
+  },
+  "system": {
+    "name": "Surfer",
+    "url": "https://cleword.cn/client/surfer/#/system"
+  },
+  "version": "0.0.1",
+  "output": "out",
+  "name": "暑假活动安排",
+  "description": ""
+}

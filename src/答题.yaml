@@ -1,0 +1,104 @@
+$schema: Dialog
+
+对话:
+  标题: 答题
+     
+  人物列表:
+    - 姓名: 毛毛 
+      地址: https://static.cleword.cn/uploads/e9937b29/7lF_laun5RonFfosfZH6K.png
+             
+    - 姓名: 大乾
+      方向: right
+      地址: https://static.cleword.cn/images/51wCWhPxfG3HN0vqnQ1Lz.png
+               
+  
+  内容:
+    
+    - 发言:
+        谁: 毛毛
+        说:
+        - 这是一个 **问卷** 示例
+
+    
+    - Survey:
+        type: radio
+        title: 第一题，单选题（有正确选项，无答案解析）
+        options:
+          - 第一项
+          - 第二项
+          - 第三项
+        answer:
+          - 第一项
+    - 问卷:
+        类型: 多选
+        标题: 第二题，多选题（有正确选项，有答案解析）
+        选项:
+          - 第一项
+          - 第二项
+          - 第三项
+        答案:
+          - 第一项
+          - 第二项
+          - 第三项
+        解析: |
+          这里是答案解析
+          
+    - 问卷:
+        类型: 单选
+        标题: 第三题，单选题（无正确选项，无答案解析）
+        选项:
+          - 第一项A
+          - 第二项B
+          - 第三项C
+ 
+    - 问卷:
+        类型: 单选
+        标题: 第四题，单选题（无正确选项，有答案解析）
+        选项:
+          - 第一项A
+          - 第二项B
+          - 第三项C
+        解析: |
+          以上答案没有对错之分
+          
+    - Survey:
+        type: radio
+        title: 第五题，这是一个有答案有分数的题
+        scoring: start
+        scorebox: true
+        options:
+          - mark: A
+            content: 选项1
+            score: 3
+          - mark: B
+            content: 选项2 
+        answer:
+          - A
+        analysis: |
+          这是题目的解析
+
+    - 问卷:
+        类型: 多选
+        标题: 第六题，中文写法在来一遍
+        选项:
+          - 标记: A
+            内容: 选项1
+            分数: 3
+          - 标记: B
+            内容: 选项2 
+        答案: [A]
+        解析: |
+          这是题目的解析
+          
+    - 问卷:
+        类型: 多选
+        标题: 第七题，题目在这里进行分数结算
+        计分: 结束
+        选项:
+          - 选项1
+          - 选项2
+
+    - Utterance:
+        name: 毛毛
+        messages:
+          - 问卷结束!!!

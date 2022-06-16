@@ -1,0 +1,19 @@
+$schema: Slideshow
+
+幻灯片:
+  标题: PPT
+
+  内容:
+    - 文本: |
+        ## 这里是重点信息
+
+    - 文本: |
+        ## 这里也是重点信息
+
+    - 图片:
+        https://res.pandateacher.com/cfxy-19-2019626204216.png
+
+    - 图文:
+        图片: https://res.pandateacher.com/cfxy-19-2019626204216.png
+        文本: 这里还是重点信息，而且它图文并茂
+    - 调用: PPT「故事」
